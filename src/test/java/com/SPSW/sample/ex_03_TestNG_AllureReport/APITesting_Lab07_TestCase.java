@@ -8,10 +8,10 @@ public class APITesting_Lab07_TestCase {
     //Valid Input 110001
     @Test
     public void Test_TC1_Valid_Pincode(){
-        pincode = "110001";
+        pincode = "560065";
         RestAssured.given()
-                .baseUri("https://api.zippopotam.us/")
-                .basePath("/N/" + pincode)
+                .baseUri("https://api.zippopotam.us")
+                .basePath("/IN/" + pincode)
                 .when().log().all()
                 .get()
                 .then().log().all()
@@ -23,8 +23,8 @@ public class APITesting_Lab07_TestCase {
     {
         pincode = "@";
         RestAssured.given()
-                .baseUri("https://api.zippopotam.us/")
-                .basePath("/N" + pincode)
+                .baseUri("https://api.zippopotam.us")
+                .basePath("/IN" + pincode)
                 .when().log().all()
                 .get()
                 .then().log().all()
@@ -36,8 +36,8 @@ public class APITesting_Lab07_TestCase {
     {
         pincode = " ";
         RestAssured.given()
-                .baseUri("https://api.zippopotam.us/")
-                .basePath("/N" + pincode)
+                .baseUri("https://api.zippopotam.us")
+                .basePath("/IN" + pincode)
                 .when().log().all()
                 .get()
                 .then().log().all()
